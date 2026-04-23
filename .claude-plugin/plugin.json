@@ -1,0 +1,6 @@
+{
+  "name": "window-recorder",
+  "description": "Record macOS app windows from Claude Desktop or Claude Code. Includes a local-shell MCP server so Claude Desktop can run recordings without manual terminal commands.",
+  "version": "1.0.0",
+  "keywords": ["skills", "mcp", "recording", "screen-capture", "macos"]
+}

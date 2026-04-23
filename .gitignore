@@ -1,0 +1,23 @@
+# Python virtual environments
+mcp/**/.venv/
+mcp/**/venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Recordings (don't commit .mov files)
+*.mov
+*.mp4
+
+# Logs
+/tmp/record_windows*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
